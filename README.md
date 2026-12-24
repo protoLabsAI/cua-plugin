@@ -37,6 +37,16 @@ ADR 0084 D5 on the deferred `cua-sandbox` path.
 
 ## Setup
 
+**Install the plugin.** From a protoAgent checkout:
+
+```sh
+python -m server plugin install https://github.com/protoLabsAI/cua-plugin
+```
+
+Or use **Settings → Plugins → Install from URL** in the console. It installs
+disabled. Enable it on the Plugins page, or add `cua` to `plugins.enabled` and
+restart. The **Computer use** settings below appear only after that.
+
 **1. Install the driver.** It is not installed for you, and this plugin never
 installs it — the probe just reports it missing until you do.
 
